@@ -1,0 +1,17 @@
+{
+  "name": "power-level-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: a rocky wasteland at dusk, seven glowing orbs, and a power level that goes over 9000 when you press, fan art after the mood of Dragon Ball Z."
+  },
+  "plugins": [
+    {
+      "name": "power-level-live",
+      "source": "./",
+      "description": "An unofficial fan theme: a rocky wasteland at dusk, seven glowing orbs, and a power level that goes over 9000 when you press, fan art after the mood of Dragon Ball Z."
+    }
+  ]
+}

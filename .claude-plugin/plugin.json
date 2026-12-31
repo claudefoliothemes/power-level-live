@@ -1,0 +1,24 @@
+{
+  "name": "power-level-live",
+  "version": "0.1.0",
+  "description": "An unofficial Dragon Ball Z fan theme, not affiliated with Toei Animation, Shueisha, or Bird Studio. All of the art is original. A rocky wasteland at dusk, drawn live on your graphics card: mesas and spires of rock stand against a huge streaked sky over a cracked plain. Right of the chat a column of aura flame rises out of a crater with nobody inside it, and pebbles and boulders lift off the ground around it. Left of the chat seven orange orbs with small red stars rest together on a flat rock, under a readout of the power level, which rests at 9000 with the flame a pale shimmer. Press anywhere to power up, or hold, and it goes over 9000: the number climbs as high as 28,060, the flame grows and turns gold, lightning crackles beside it, the cloud rings back from it, the rocks float higher, and the readout flashes once as it goes over. Leave it alone and it settles back to 9000 over about half a minute, and now and then it powers up by itself. Move the pointer to stir up dust and a few sparks. No characters, logos, or anything else from the show are in it. With quiet sound: a low wind, a deep hum, and a rising tone when you press.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/power-level-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "anime",
+    "wasteland",
+    "sunset",
+    "aura",
+    "power-level",
+    "live",
+    "shader"
+  ],
+  "repository": "https://github.com/claudefoliothemes/power-level-live"
+}
